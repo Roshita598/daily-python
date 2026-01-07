@@ -1,0 +1,13 @@
+import os
+
+def count_files(path="."):
+    files = [
+        f for f in os.listdir(path)
+        if os.path.isfile(os.path.join(path, f))
+    ]
+    return len(files)
+
+if __name__ == "__main__":
+    total = count_files()
+    print("Total files in directory:", total)
+
